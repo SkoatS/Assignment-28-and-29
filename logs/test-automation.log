@@ -1,0 +1,15 @@
+2025-11-22 21:08:39.029 [Test worker] INFO  tests.BaseTest - Loaded config env: prod
+2025-11-22 21:08:40.869 [Test worker] INFO  tests.LoginTest - [Thread-1] Starting testFailedLogin with HARD ASSERTIONS...
+2025-11-22 21:08:40.879 [Test worker] INFO  org.example.Pages.LoginPage - Logging in with username: locked_out_user
+2025-11-22 21:08:41.014 [Test worker] INFO  org.example.Pages.LoginPage - user berhasil yey
+2025-11-22 21:08:41.114 [Test worker] INFO  org.example.Pages.LoginPage - user berhasil juga
+2025-11-22 21:08:41.182 [Test worker] INFO  org.example.Pages.LoginPage - ini sih GGMU
+2025-11-22 21:08:41.219 [Test worker] INFO  tests.LoginTest - [Thread-1] Actual error message: Epic sadface: Sorry, this user has been locked out.
+2025-11-22 21:08:41.219 [Test worker] INFO  tests.LoginTest - [Thread-1] Expected error message: Epic sadface: Sorry, this user has been locked out.
+2025-11-22 21:08:41.221 [Test worker] INFO  tests.LoginTest - [Thread-1] ✓ HARD ASSERT PASSED: Error message validation
+2025-11-22 21:08:41.221 [Test worker] INFO  tests.LoginTest - [Thread-1] ✓ HARD ASSERT PASSED: Error message is not empty
+2025-11-22 21:08:41.227 [Test worker] INFO  tests.LoginTest - [Thread-1] ✓ HARD ASSERT PASSED: Still on login page
+2025-11-22 21:08:41.227 [Test worker] INFO  tests.LoginTest - [Thread-1] ✓ HARD ASSERT PASSED: Not on inventory page
+2025-11-22 21:08:41.227 [Test worker] INFO  tests.LoginTest - [Thread-1] ✓ ALL HARD ASSERTIONS PASSED
+2025-11-22 21:08:41.230 [Test worker] INFO  tests.BaseTest - Clearing session and cookies...
+2025-11-22 21:08:41.242 [Test worker] INFO  tests.BaseTest - Session cleared successfully
